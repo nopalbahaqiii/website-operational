@@ -1,0 +1,309 @@
+﻿
+@using System.Globalization
+@{
+    ViewData["Title"] = "Artikel";
+    var id = new CultureInfo("id-ID");
+
+    // Data contoh. Ganti dengan @model dari controller jika sudah tersedia.
+    var articles = new[]
+    {
+        new { Slug = "dialog-lintas-agama-2026", Title = "Dialog Lintas Agama Bahas Harmoni Ibu Kota", Category = "Pertemuan", Description = "FKUB DKI Jakarta mempertemukan pemuka enam agama untuk membahas kerukunan dan kolaborasi di tingkat kota.", Author = "Admin FKUB", Date = new DateTime(2026, 10, 12), Picture = "/client/img/article/artikel-1.jpg" },
+        new { Slug = "bakti-sosial-antarumat", Title = "Bakti Sosial Antarumat Beragama di Jakarta Utara", Category = "Kegiatan", Description = "Warga lintas agama bergotong royong dalam kegiatan bakti sosial.", Author = "Admin FKUB", Date = new DateTime(2026, 10, 5), Picture = "/client/img/article/artikel-2.jpg" },
+        new { Slug = "fkub-terima-kunjungan", Title = "FKUB Terima Kunjungan Delegasi Kerukunan Daerah", Category = "Berita", Description = "Kunjungan studi banding pengurus FKUB daerah ke Jakarta.", Author = "Admin FKUB", Date = new DateTime(2026, 9, 28), Picture = "/client/img/article/artikel-3.jpg" },
+        new { Slug = "rapat-koordinasi-wilayah", Title = "Rapat Koordinasi FKUB Enam Wilayah Kota", Category = "Pertemuan", Description = "Koordinasi program kerja tahunan FKUB wilayah.", Author = "Admin FKUB", Date = new DateTime(2026, 9, 20), Picture = "/client/img/article/artikel-4.jpg" },
+    };
+
+    var sorted = articles.OrderByDescending(a => a.Date).ToList();
+    var featured = sorted.First();
+    
+    string CatClass(string c) => "art-cat-" + c.ToLower();
+}
+
+<!-- HEADER -->
+<header class="art-hero">
+    <div class="container">
+        <nav class="art-breadcrumb">
+            <a href="/">Home</a>
+            <span class="sep">›</span>
+            <span class="cur">News</span>
+        </nav>
+        <h1 class="art-hero-title">Berita &amp; Informasi</h1>
+        <p class="art-hero-desc">
+            Kabar terkini seputar kegiatan FKUB DKI Jakarta, dialog antaragama,
+            dan harmoni umat beragama di ibu kota.
+        </p>
+    </div>
+</header>
+
+<!-- TOOLBAR -->
+<div class="art-toolbar">
+    <div class="container d-flex flex-wrap align-items-center gap-3">
+        <div class="art-cats flex-grow-1" id="artCats">
+            <button type="button" class="art-cat-btn active" data-cat="Semua">Semua</button>
+            <button type="button" class="art-cat-btn" data-cat="Berita">Berita</button>
+            <button type="button" class="art-cat-btn" data-cat="Kegiatan">Kegiatan</button>
+            <button type="button" class="art-cat-btn" data-cat="Pertemuan">Pertemuan</button>
+        </div>
+        <div class="d-flex align-items-center gap-2">
+            <form id="artSearchForm" class="art-search">
+                <input type="text" id="artSearchInput" placeholder="Cari artikel..." />
+                <button type="submit">Cari</button>
+            </form>
+            <div class="art-view">
+                <button type="button" id="artViewGrid" class="active" title="Grid">&#8862;</button>
+                <button type="button" id="artViewList" title="List">&#9776;</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<main class="container art-main">
+
+    <div class="art-status">
+        <p id="artStatus" class="art-status-text"></p>
+        <button type="button" id="artReset" class="art-reset d-none">Reset Filter</button>
+    </div>
+
+    <!-- FEATURED ARTICLE -->
+    <section id="artFeatured" class="art-section">
+        <div class="art-title">
+            <h2>Berita Utama</h2>
+            <div class="line"></div>
+            <span class="tag">Featured</span>
+        </div>
+        <a href="@Url.Action("Detail", "Artikel", new { slug = featured.Slug })" class="art-featured">
+            <div class="art-featured-img" style="background-image:url('@featured.Picture')"></div>
+            <div class="art-featured-body">
+                <span class="art-pill @CatClass(featured.Category)">@featured.Category</span>
+                <h2>@featured.Title</h2>
+                <p>@featured.Description</p>
+                <div class="art-meta">
+                    <span class="author">@featured.Author</span>
+                    <span class="dot">·</span>
+                    <span>@featured.Date.ToString("d MMMM yyyy", id)</span>
+                </div>
+                <span class="art-more">Baca Selengkapnya →</span>
+            </div>
+        </a>
+    </section>
+
+    <!-- EMPTY STATE -->
+    <div id="artEmpty" class="art-empty d-none">
+        <div class="icon">🔍</div>
+        <h3>Artikel tidak ditemukan</h3>
+        <p>Coba ubah kata kunci atau pilih kategori lain.</p>
+        <button type="button" id="artEmptyReset" class="art-btn-fill">Lihat Semua Artikel</button>
+    </div>
+
+    <!-- LIST SECTION TITLE -->
+    <div id="artListTitle" class="art-title">
+        <h2 id="artListTitleText">Semua Berita</h2>
+        <div class="line"></div>
+        <span class="tag" id="artListTitleTag"></span>
+    </div>
+
+    <!-- GRID VIEW -->
+    <div id="artGrid" class="art-grid">
+        @foreach (var a in sorted)
+        {
+            <a href="@Url.Action("Detail", "Artikel", new { slug = a.Slug })" 
+               class="art-card art-item"
+               data-id="@a.Slug" 
+               data-category="@a.Category" 
+               data-title="@a.Title.ToLower()">
+                <div class="art-card-img" style="background-image:url('@a.Picture')"></div>
+                <div class="art-card-body">
+                    <span class="art-pill small @CatClass(a.Category)">@a.Category</span>
+                    <h3>@a.Title</h3>
+                    <div class="art-meta">
+                        <span class="author">@a.Author</span>
+                        <span class="dot">·</span>
+                        <span>@a.Date.ToString("d MMM yyyy", id)</span>
+                    </div>
+                </div>
+            </a>
+        }
+    </div>
+
+    <!-- LIST VIEW -->
+    <div id="artList" class="art-list d-none">
+        @foreach (var a in sorted)
+        {
+            <a href="@Url.Action("Detail", "Artikel", new { slug = a.Slug })" 
+               class="art-row art-item"
+               data-id="@a.Slug" 
+               data-category="@a.Category" 
+               data-title="@a.Title.ToLower()">
+                <div>
+                    <span class="art-pill @CatClass(a.Category)">@a.Category</span>
+                    <h3>@a.Title</h3>
+                    <div class="art-meta">
+                        <span class="author">@a.Author</span>
+                        <span class="dot">·</span>
+                        <span>@a.Date.ToString("d MMM yyyy", id)</span>
+                    </div>
+                </div>
+                <div class="art-row-img" style="background-image:url('@a.Picture')"></div>
+            </a>
+        }
+    </div>
+
+    <!-- PAGINATION -->
+    <div id="artPager" class="art-pager"></div>
+
+</main>
+
+@section Scripts {
+    <script>
+        (function () {
+            var PER_PAGE = 10;
+            var FEATURED_ID = "@featured.Slug";
+
+            var state = { cat: "Semua", query: "", view: "grid", page: 1 };
+
+            var items = document.querySelectorAll(".art-item");
+            var featured = document.getElementById("artFeatured");
+            var grid = document.getElementById("artGrid");
+            var list = document.getElementById("artList");
+            var pager = document.getElementById("artPager");
+            var empty = document.getElementById("artEmpty");
+            var status = document.getElementById("artStatus");
+            var resetBtn = document.getElementById("artReset");
+            var listTitle = document.getElementById("artListTitle");
+
+            function isDefault() { 
+                return state.cat === "Semua" && !state.query; 
+            }
+
+            function render() {
+                var def = isDefault();
+
+                // Featured hanya tampil di mode grid + filter default
+                featured.classList.toggle("d-none", !(def && state.view === "grid"));
+
+                items.forEach(function (el) {
+                    var okCat = state.cat === "Semua" || el.dataset.category === state.cat;
+                    var okQ = !state.query || el.dataset.title.indexOf(state.query.toLowerCase()) > -1;
+                    var isFeat = def && el.dataset.id === FEATURED_ID;
+                    el.dataset.match = (okCat && okQ && !isFeat) ? "1" : "0";
+                });
+
+                // Hitung daftar match unik berdasarkan ID
+                var ids = [];
+                grid.querySelectorAll(".art-item").forEach(function (el) {
+                    if (el.dataset.match === "1") ids.push(el.dataset.id);
+                });
+
+                var total = ids.length;
+                var totalPages = Math.max(1, Math.ceil(total / PER_PAGE));
+                if (state.page > totalPages) state.page = totalPages;
+                
+                var start = (state.page - 1) * PER_PAGE;
+                var pageIds = ids.slice(start, start + PER_PAGE);
+
+                items.forEach(function (el) {
+                    el.classList.toggle("d-none", pageIds.indexOf(el.dataset.id) === -1);
+                });
+
+                grid.classList.toggle("d-none", state.view !== "grid");
+                list.classList.toggle("d-none", state.view !== "list");
+
+                var hasAny = total > 0 || (def && state.view === "grid");
+                empty.classList.toggle("d-none", hasAny);
+                listTitle.classList.toggle("d-none", total === 0);
+
+                document.getElementById("artListTitleText").textContent =
+                    state.cat === "Semua" ? "Semua Berita" : state.cat;
+                document.getElementById("artListTitleTag").textContent = total + " Artikel";
+
+                var txt = total + " artikel ditemukan";
+                if (state.cat !== "Semua") txt += ' dalam "' + state.cat + '"';
+                if (state.query) txt += ' untuk "' + state.query + '"';
+                if (totalPages > 1) txt += " — halaman " + state.page + " dari " + totalPages;
+                status.textContent = txt;
+                resetBtn.classList.toggle("d-none", def);
+
+                renderPager(totalPages);
+            }
+
+            function renderPager(totalPages) {
+                pager.innerHTML = "";
+                if (totalPages <= 1) return;
+
+                function btn(label, page, opts) {
+                    opts = opts || {};
+                    var b = document.createElement("button");
+                    b.type = "button";
+                    b.textContent = label;
+                    if (opts.active) b.className = "active";
+                    if (opts.disabled) { 
+                        b.disabled = true; 
+                    } else {
+                        b.addEventListener("click", function () {
+                            state.page = page; 
+                            render(); 
+                            window.scrollTo({ top: 0, behavior: "smooth" });
+                        });
+                    }
+                    pager.appendChild(b);
+                }
+
+                btn("← Prev", state.page - 1, { disabled: state.page === 1 });
+                for (var i = 1; i <= totalPages; i++) {
+                    btn(String(i), i, { active: i === state.page });
+                }
+                btn("Next →", state.page + 1, { disabled: state.page === totalPages });
+            }
+
+            function resetAll() {
+                state.cat = "Semua"; 
+                state.query = ""; 
+                state.page = 1;
+                document.getElementById("artSearchInput").value = "";
+                document.querySelectorAll(".art-cat-btn").forEach(function (b) {
+                    b.classList.toggle("active", b.dataset.cat === "Semua");
+                });
+                render();
+            }
+
+            document.querySelectorAll(".art-cat-btn").forEach(function (b) {
+                b.addEventListener("click", function () {
+                    state.cat = b.dataset.cat; 
+                    state.page = 1;
+                    document.querySelectorAll(".art-cat-btn").forEach(function (x) { 
+                        x.classList.remove("active"); 
+                    });
+                    b.classList.add("active");
+                    render();
+                });
+            });
+
+            document.getElementById("artSearchForm").addEventListener("submit", function (e) {
+                e.preventDefault();
+                state.query = document.getElementById("artSearchInput").value.trim();
+                state.page = 1;
+                render();
+            });
+
+            document.getElementById("artViewGrid").addEventListener("click", function () {
+                state.view = "grid"; 
+                this.classList.add("active");
+                document.getElementById("artViewList").classList.remove("active"); 
+                render();
+            });
+
+            document.getElementById("artViewList").addEventListener("click", function () {
+                state.view = "list"; 
+                this.classList.add("active");
+                document.getElementById("artViewGrid").classList.remove("active"); 
+                render();
+            });
+
+            resetBtn.addEventListener("click", resetAll);
+            document.getElementById("artEmptyReset").addEventListener("click", resetAll);
+
+            render();
+        })();
+    </script>
+}

@@ -1,0 +1,258 @@
+﻿@{
+    ViewData["Title"] = "Tempat Ibadah";
+
+    // Data contoh. Nanti bisa diganti dengan model dari Controller (@Model)
+    var places = new[]
+    {
+        new { Id = 1, Nama = "Masjid Al-Ikhlas", Religion = "Islam", Address = "Jl. Veteran No. 12, Jakarta Barat", Picture = "/client/img/ibadah/masjid-1.jpg", Phone = "08123456789" },
+        new { Id = 2, Nama = "Masjid Jami Jakarta", Religion = "Islam", Address = "Jl. Merdeka Barat No. 3, Jakarta Barat", Picture = "/client/img/ibadah/masjid-2.jpg", Phone = "08123456789" },
+        new { Id = 3, Nama = "Masjid Al-Muchlishin", Religion = "Islam", Address = "Jl. Dr. Muwardi, Jakarta Barat", Picture = "/client/img/ibadah/masjid-3.jpg", Phone = "08123456789" },
+        new { Id = 4, Nama = "Gereja Kristen Immanuel", Religion = "Kristen_Protestan", Address = "Jl. Ijen No. 45, Jakarta Barat", Picture = "/client/img/ibadah/gereja-1.jpg", Phone = "08123456789" },
+        new { Id = 5, Nama = "Gereja GPIB Immanuel", Religion = "Kristen_Protestan", Address = "Jl. Basuki Rahmat No. 20, Jakarta Barat", Picture = "/client/img/ibadah/gereja-2.jpg", Phone = "08123456789" },
+        new { Id = 6, Nama = "Gereja Katolik Santo Yusuf", Religion = "Kristen_Katolik", Address = "Jl. Bandung No. 8, Jakarta Barat", Picture = "/client/img/ibadah/katolik-1.jpg", Phone = "08123456789" },
+        new { Id = 7, Nama = "Pura Giri Arjuno", Religion = "Hindu", Address = "Jl. Terusan Halmahera, Jakarta Barat", Picture = "/client/img/ibadah/pura-1.jpg", Phone = "08123456789" },
+        new { Id = 8, Nama = "Vihara Dhammadipa Arama", Religion = "Buddha", Address = "Jl. Simpang Borobudur No. 1, Jakarta Barat", Picture = "/client/img/ibadah/vihara-1.jpg", Phone = "08123456789" },
+        new { Id = 9, Nama = "Klenteng Eng An Kiong", Religion = "Konghucu", Address = "Jl. Laksamana Martadinata No. 1, Jakarta Barat", Picture = "/client/img/ibadah/klenteng-1.jpg", Phone = "08123456789" }
+    };
+
+    var religions = new[]
+    {
+        new { Key = "Islam", Label = "Islam", Class = "rel-islam" },
+        new { Key = "Kristen_Protestan", Label = "Kristen Protestan", Class = "rel-protestan" },
+        new { Key = "Kristen_Katolik", Label = "Kristen Katolik", Class = "rel-katolik" },
+        new { Key = "Hindu", Label = "Hindu", Class = "rel-hindu" },
+        new { Key = "Buddha", Label = "Buddha", Class = "rel-buddha" },
+        new { Key = "Konghucu", Label = "Konghucu", Class = "rel-konghucu" }
+    };
+
+    string GetReligionLabel(string key) => religions.FirstOrDefault(r => r.Key == key)?.Label ?? key;
+    string GetReligionClass(string key) => religions.FirstOrDefault(r => r.Key == key)?.Class ?? "";
+}
+
+<!-- HERO HEADER -->
+<header class="ibd-hero">
+    <div class="container">
+        <nav class="ibd-breadcrumb">
+            <a href="/">Home</a> <span class="sep">›</span> <span class="cur">Tempat Ibadah</span>
+        </nav>
+        <h1 class="ibd-hero-title">Tempat Ibadah</h1>
+        <p class="ibd-hero-desc">
+            Direktori rumah ibadah lintas agama di Jakarta yang telah didata dan difasilitasi oleh FKUB JAKARTA BARAT.
+        </p>
+    </div>
+</header>
+
+<!-- MAIN DIRECTORY -->
+<section id="direktori" class="container ibd-main">
+    <div class="d-flex align-items-center justify-content-between flex-wrap gap-3 mb-4">
+        <h2 class="ibd-section-title">Direktori Lengkap</h2>
+        <span class="ibd-badge-count" id="ibdTotalCount">0 TEMPAT</span>
+    </div>
+
+    <!-- TOOLBAR -->
+    <div class="ibd-toolbar d-flex flex-wrap align-items-center justify-content-between gap-3 mb-5">
+        <div class="ibd-cats d-flex align-items-center gap-2 overflow-auto py-1" id="ibdCats">
+            <button type="button" class="ibd-cat-btn active" data-rel="Semua">Semua</button>
+            @foreach (var r in religions)
+            {
+                <button type="button" class="ibd-cat-btn @r.Class" data-rel="@r.Key">@r.Label</button>
+            }
+        </div>
+        <div class="ibd-search d-flex align-items-center gap-2">
+            <form id="ibdSearchForm" class="d-flex align-items-center gap-2">
+                <input type="text" id="ibdSearchInput" placeholder="Cari tempat ibadah..." />
+                <button type="submit">Cari</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- DIRECTORY ROWS / GRID -->
+    <div id="ibdContainer">
+        @foreach (var r in religions)
+        {
+            var relPlaces = places.Where(p => p.Religion == r.Key).ToList();
+            if (relPlaces.Any())
+            {
+                <div class="ibd-religion-block mb-5" data-religion-block="@r.Key">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <h3 class="ibd-rel-title">@r.Label</h3>
+                        <div class="ibd-row-pager d-flex align-items-center gap-2" data-rel-pager="@r.Key">
+                            <button type="button" class="btn-pager-prev" disabled>‹</button>
+                            <span class="pager-text">1 / 1</span>
+                            <button type="button" class="btn-pager-next" disabled>›</button>
+                        </div>
+                    </div>
+                    <div class="row g-4 ibd-card-grid">
+                        @foreach (var p in relPlaces)
+                        {
+                            <div class="col-12 col-md-6 col-lg-4 ibd-item" data-id="@p.Id" data-religion="@p.Religion" data-title="@p.Nama.ToLower()">
+                                <div class="ibd-card">
+                                    <div class="ibd-card-img" style="background-image: url('@p.Picture');">
+                                        <div class="ibd-card-actions">
+                                            <button type="button" title="Lokasi"><i class="ri-map-pin-line"></i></button>
+                                            <button type="button" title="Telepon"><i class="ri-phone-line"></i></button>
+                                            <button type="button" title="Bagikan"><i class="ri-share-line"></i></button>
+                                        </div>
+                                    </div>
+                                    <div class="ibd-card-body">
+                                        <span class="ibd-pill @GetReligionClass(p.Religion)">@GetReligionLabel(p.Religion).ToUpper()</span>
+                                        <h4 class="ibd-card-title">@p.Nama</h4>
+                                        <p class="ibd-card-address"><i class="ri-map-pin-2-line"></i> @p.Address</p>
+                                        <a href="/ibadah/detail/@p.Id" class="ibd-card-link">Lihat Detail →</a>
+                                    </div>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                </div>
+            }
+        }
+    </div>
+
+    <!-- EMPTY STATE -->
+    <div id="ibdEmpty" class="ibd-empty d-none text-center py-5">
+        <div class="fs-1 text-muted">🔍</div>
+        <h4 class="mt-2 text-secondary">Tidak ada tempat ibadah yang cocok</h4>
+        <p class="text-muted">Coba ubah kata kunci atau pilih kategori agama lain.</p>
+    </div>
+</section>
+
+<!-- EXTRA STEPS SECTION -->
+<section class="ibd-steps py-5 bg-light mt-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold text-dark">Cara Menemukan Tempat Ibadah</h2>
+            <p class="text-muted">Tiga langkah singkat sebelum kamu berkunjung.</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="ibd-step-card p-4 bg-white rounded-3 shadow-sm h-100">
+                    <span class="ibd-step-num">01</span>
+                    <h4 class="fw-bold mt-3">Pilih Wilayah</h4>
+                    <p class="text-muted">Tentukan wilayah Jakarta yang ingin kamu cari — Pusat, Barat, Timur, Selatan, atau Utara.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="ibd-step-card p-4 bg-white rounded-3 shadow-sm h-100">
+                    <span class="ibd-step-num">02</span>
+                    <h4 class="fw-bold mt-3">Pilih Agama</h4>
+                    <p class="text-muted">Saring direktori berdasarkan agama atau keyakinan yang kamu cari.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="ibd-step-card p-4 bg-white rounded-3 shadow-sm h-100">
+                    <span class="ibd-step-num">03</span>
+                    <h4 class="fw-bold mt-3">Datang & Konfirmasi</h4>
+                    <p class="text-muted">Cek alamat dan kontak di halaman detail sebelum berkunjung langsung.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <script>
+        (function () {
+            var CARDS_PER_PAGE = 3;
+            var state = { activeReligion: "Semua", query: "", pages: {} };
+
+            var items = Array.from(document.querySelectorAll(".ibd-item"));
+            var blocks = Array.from(document.querySelectorAll("[data-religion-block]"));
+            var totalCountEl = document.getElementById("ibdTotalCount");
+            var emptyEl = document.getElementById("ibdEmpty");
+
+            blocks.forEach(function (b) {
+                state.pages[b.dataset.religionBlock] = 0;
+            });
+
+            function render() {
+                var queryLower = state.query.toLowerCase().trim();
+                var totalVisible = 0;
+
+                blocks.forEach(function (block) {
+                    var relKey = block.dataset.religionBlock;
+                    var isRelMatch = state.activeReligion === "Semua" || state.activeReligion === relKey;
+
+                    var blockItems = items.filter(function (el) {
+                        var matchRel = el.dataset.religion === relKey;
+                        var matchQ = !queryLower || el.dataset.title.indexOf(queryLower) > -1;
+                        return matchRel && matchQ;
+                    });
+
+                    if (!isRelMatch || blockItems.length === 0) {
+                        block.classList.add("d-none");
+                        items.filter(function (e) { return e.dataset.religion === relKey; })
+                             .forEach(function (e) { e.classList.add("d-none"); });
+                    } else {
+                        block.classList.remove("d-none");
+                        totalVisible += blockItems.length;
+
+                        var totalPages = Math.ceil(blockItems.length / CARDS_PER_PAGE) || 1;
+                        if (state.pages[relKey] >= totalPages) state.pages[relKey] = totalPages - 1;
+                        if (state.pages[relKey] < 0) state.pages[relKey] = 0;
+
+                        var curPage = state.pages[relKey];
+                        var start = curPage * CARDS_PER_PAGE;
+                        var visibleSlice = (state.activeReligion === "Semua")
+                            ? blockItems.slice(start, start + CARDS_PER_PAGE)
+                            : blockItems;
+
+                        items.filter(function (e) { return e.dataset.religion === relKey; }).forEach(function (el) {
+                            var isShow = visibleSlice.indexOf(el) > -1;
+                            el.classList.toggle("d-none", !isShow);
+                        });
+
+                        var pagerEl = block.querySelector("[data-rel-pager]");
+                        if (pagerEl) {
+                            if (state.activeReligion === "Semua" && totalPages > 1) {
+                                pagerEl.classList.remove("d-none");
+                                var prevBtn = pagerEl.querySelector(".btn-pager-prev");
+                                var nextBtn = pagerEl.querySelector(".btn-pager-next");
+                                var textSpan = pagerEl.querySelector(".pager-text");
+
+                                textSpan.textContent = (curPage + 1) + " / " + totalPages;
+                                prevBtn.disabled = curPage === 0;
+                                nextBtn.disabled = curPage === totalPages - 1;
+
+                                prevBtn.onclick = function () {
+                                    if (state.pages[relKey] > 0) {
+                                        state.pages[relKey]--;
+                                        render();
+                                    }
+                                };
+                                nextBtn.onclick = function () {
+                                    if (state.pages[relKey] < totalPages - 1) {
+                                        state.pages[relKey]++;
+                                        render();
+                                    }
+                                };
+                            } else {
+                                pagerEl.classList.add("d-none");
+                            }
+                        }
+                    }
+                });
+
+                totalCountEl.textContent = totalVisible + " TEMPAT";
+                emptyEl.classList.toggle("d-none", totalVisible > 0);
+            }
+
+            document.querySelectorAll(".ibd-cat-btn").forEach(function (btn) {
+                btn.addEventListener("click", function () {
+                    state.activeReligion = btn.dataset.rel;
+                    document.querySelectorAll(".ibd-cat-btn").forEach(function (b) { b.classList.remove("active"); });
+                    btn.classList.add("active");
+                    render();
+                });
+            });
+
+            document.getElementById("ibdSearchForm").addEventListener("submit", function (e) {
+                e.preventDefault();
+                state.query = document.getElementById("ibdSearchInput").value;
+                render();
+            });
+
+            render();
+        })();
+    </script>
+}

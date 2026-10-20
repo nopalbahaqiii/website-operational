@@ -1,0 +1,18 @@
+﻿<!DOCTYPE html>
+
+
+<html lang="en">
+<head>
+        @await Html.PartialAsync("~/Areas/Portal/Views/Shared/Partial/_TitleMeta.cshtml")
+        @RenderSection("styles", false)
+        @await Html.PartialAsync("~/Areas/Portal/Views/Shared/Partial/_HeadCSS.cshtml")
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbarCollapse">
+        @await Html.PartialAsync("~/Areas/Portal/Views/Shared/Partial/_Navbar.cshtml")
+        @RenderBody()
+        @await Html.PartialAsync("~/Areas/Portal/Views/Shared/Partial/_Footer.cshtml")
+        @await Html.PartialAsync("~/Areas/Portal/Views/Shared/Partial/_Vendor.cshtml")
+        @RenderSection("scripts", required: false)
+</body>
+</html>

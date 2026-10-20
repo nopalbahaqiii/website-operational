@@ -1,0 +1,25 @@
+using System;
+using System.ComponentModel.DataAnnotations;
+using fkub_website.Models.Enum;
+
+namespace fkub_website.Models;
+
+public class Member
+{
+  public int Id { get; set; }
+
+  [Required]
+  public required string FirstName { get; set; }
+
+  [Required]
+  public required string LastName { get; set; }
+  public string Email { get; set; } = string.Empty;
+  public DateTime HireDate { get; set; }
+
+  [Required]
+  public decimal Salary { get; set; }
+
+  [Required]
+  public required string Departement { get; set; }
+  public Status Status { get; set; }
+}
