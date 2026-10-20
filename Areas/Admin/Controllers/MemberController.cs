@@ -1,21 +1,20 @@
 using Microsoft.AspNetCore.Mvc;
 
-namespace fkub_website.Controllers
+namespace fkub_website.Areas.Admin.Controllers;
+
+[Area("Admin")]
+[Route("admin/member")]
+public class MemberController : Controller
 {
-
-    [Route("admin/member")]
-    public class MemberController : Controller
+    public IActionResult Member()
     {
-        [HttpGet("list")]
-        public IActionResult Member()
-        {
-            return View("~/Views/Admin/Member/List.cshtml");
-        }
+        return View();
+    }
 
-        [HttpGet("/api/member/list")]
-        public async Task<IActionResult> MemberList()
-        {
-            return Ok();
-        }
+    [HttpGet("list")]
+    public async Task<IActionResult> MemberList()
+    {
+        return Ok();
     }
 }
+
