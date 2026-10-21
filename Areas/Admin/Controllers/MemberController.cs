@@ -14,7 +14,7 @@ public class MemberController : Controller
     [HttpGet("list")]
     public async Task<IActionResult> MemberList()
     {
-        return Ok();
+        return View();
     }
 }
 

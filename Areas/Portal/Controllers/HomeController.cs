@@ -1,7 +1,6 @@
 using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
 using fkub_website.Models;
-using Microsoft.EntityFrameworkCore.Metadata.Internal;
 
 namespace fkub_website.Controllers.Portal;
 

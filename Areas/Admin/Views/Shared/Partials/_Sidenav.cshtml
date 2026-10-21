@@ -2,7 +2,8 @@
 <div class="sidenav-menu">
 
     <!-- Brand Logo -->
-    <a href=@Url.Action("Index", "/admin/dashboard") class="logo">
+    @* <a href=@Url.Action("Index", "/admin/dashboard") class="logo"> *@
+    <a asp-area="Admin" asp-controller="Dashboard" asp-action="Index">
         <span class="logo-light">
             <span class="logo-lg"><img src="~/admin/images/logo.png" alt="logo"></span>
             <span class="logo-sm"><img src="~/admin/images/logo-sm.png" alt="small logo"></span>
@@ -230,7 +231,7 @@
                 <div class="collapse" id="sidebarContacts">
                     <ul class="sub-menu">
                         <li class="side-nav-item">
-                            <a href=@Url.Action("list", "/admin/member") class="side-nav-link">
+                            <a asp-area="Admin" asp-controller="Member" asp-action="MemberList" class="side-nav-link">
                                 <span class="menu-text">List</span>
                             </a>
                         </li>
