@@ -1,5 +1,6 @@
 using System;
 using System.ComponentModel.DataAnnotations;
+using System.Text.Json.Serialization;
 using fkub_website.Models.Enum;
 
 namespace fkub_website.Models;
@@ -21,5 +22,7 @@ public class Member
 
   [Required]
   public required string Departement { get; set; }
+
+  [JsonConverter(typeof(JsonStringEnumConverter))]
   public Status Status { get; set; }
 }

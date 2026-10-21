@@ -1,14 +1,116 @@
 ﻿@{
-    ViewData["Title"] = "List";
+ViewData["Title"] = "List";
 }
-@using fkub_website.Models
 @model List<Member>
 
-<div>
-    <h1>This Member List Page</h1>
+    <div class="card">
+        <div class="card-header border-bottom border-dashed d-flex align-items-center">
+            <h1>This Member List Page</h1>
+        </div>
 
-    @foreach (var member in Model)
-    {
-        <p> My First Name is @member.FirstName</p>
-    }
-</div>
+        <div class="card-body">
+            <form class="d-flex align-items-start flex-wrap justify-content-sm-start gap-2 mb-2">
+                <div class="d-flex align-items-start flex-wrap">
+                <label for="membersearch-input" class="visually-hidden">Search</label>
+                <input type="search" class="form-control" id="membersearch-input" placeholder="Search...">
+            </div>
+            </form>
+            @if(Model.Count == 0)
+            {
+            <p>No Data</p>
+            } 
+            else 
+            {
+            <table class="table table-striped mb-0">
+                
+                @foreach(var member in Model)
+                {
+                <thead>
+                    <tr>
+                        <th>User</th>
+                        <th>Account No.</th>
+                        <th>Balance</th>
+                        <th class="text-center">Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <img src="~/admin/images/users/avatar-2.jpg" alt="table-user"
+                                class="me-2 avatar-sm rounded-circle" />
+                            @member.FirstName
+                        </td>
+                        <td>AC336 508 2157</td>
+                        <td>July 24, 1950</td>
+                        <td class="text-muted text-center">
+                            <a href="javascript: void(0);" class="link-reset fs-20 p-1"> <i
+                                    class="ti ti-pencil"></i></a>
+                            <a href="javascript: void(0);" class="link-reset fs-20 p-1"> <i class="ti ti-trash"></i></a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <img src="~/admin/images/users/avatar-3.jpg" alt="table-user"
+                                class="me-2 avatar-sm rounded-circle" />
+                            Ann C. Thompson
+                        </td>
+                        <td>SB646 473 2057</td>
+                        <td>January 25, 1959</td>
+                        <td class="text-muted text-center">
+                            <a href="javascript: void(0);" class="link-reset fs-20 p-1"> <i
+                                    class="ti ti-pencil"></i></a>
+                            <a href="javascript: void(0);" class="link-reset fs-20 p-1"> <i class="ti ti-trash"></i></a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <img src="~/admin/images/users/avatar-4.jpg" alt="table-user"
+                                class="me-2 avatar-sm rounded-circle" />
+                            Paul J. Friend
+                        </td>
+                        <td>DL281 308 0793</td>
+                        <td>September 1, 1939</td>
+                        <td class="text-muted text-center">
+                            <a href="javascript: void(0);" class="link-reset fs-20 p-1"> <i
+                                    class="ti ti-pencil"></i></a>
+                            <a href="javascript: void(0);" class="link-reset fs-20 p-1"> <i class="ti ti-trash"></i></a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <img src="~/admin/images/users/avatar-5.jpg" alt="table-user"
+                                class="me-2 avatar-sm rounded-circle" />
+                            Sean C. Nguyen
+                        </td>
+                        <td>CA269 714 6825</td>
+                        <td>February 5, 1994</td>
+                        <td class="text-muted text-center">
+                            <a href="javascript: void(0);" class="link-reset fs-20 p-1"> <i
+                                    class="ti ti-pencil"></i></a>
+                            <a href="javascript: void(0);" class="link-reset fs-20 p-1"> <i class="ti ti-trash"></i></a>
+                        </td>
+                    </tr>
+                </tbody>
+                }
+            </table>
+            }
+            <div class="mt-2 ">
+                <nav aria-label="...">
+                    <ul class="pagination justify-content-end">
+                        <li class="page-item disabled">
+                            <a class="page-link">Previous</a>
+                        </li>
+                        <li class="page-item"><a class="page-link" href="#">1</a></li>
+                        <li class="page-item active">
+                            <a class="page-link" href="#" aria-current="page">2</a>
+                        </li>
+                        <li class="page-item"><a class="page-link" href="#">3</a></li>
+                        <li class="page-item">
+                            <a class="page-link" href="#">Next</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </div>
+
