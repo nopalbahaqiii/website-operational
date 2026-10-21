@@ -34,5 +34,6 @@ app.MapControllerRoute(
     pattern: "{controller=Home}/{action=Index}/{id?}")
     .WithStaticAssets();
 
+await DbInitializer.InitDb(app);
 
 app.Run();

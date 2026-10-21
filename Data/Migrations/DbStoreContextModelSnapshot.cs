@@ -57,7 +57,7 @@ namespace fkub_website.Data.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Members");
+                    b.ToTable("Members", (string)null);
                 });
 #pragma warning restore 612, 618
         }
