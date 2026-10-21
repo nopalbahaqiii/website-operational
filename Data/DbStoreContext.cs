@@ -17,7 +17,7 @@ public class DbStoreContext(DbContextOptions<DbStoreContext> options) : DbContex
         FirstName = "Naufal",
         LastName = "Baihaqi",
         Email = "nopal@gmail.com",
-        HireDate = DateTime.UtcNow,
+        HireDate = new DateTime(2025, 1, 1),
         Salary = 5000000,
         Departement = "Staff",
         Status = 0

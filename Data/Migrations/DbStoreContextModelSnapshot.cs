@@ -57,7 +57,20 @@ namespace fkub_website.Data.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Members", (string)null);
+                    b.ToTable("Members");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Departement = "Staff",
+                            Email = "nopal@gmail.com",
+                            FirstName = "Naufal",
+                            HireDate = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            LastName = "Baihaqi",
+                            Salary = 5000000m,
+                            Status = 0
+                        });
                 });
 #pragma warning restore 612, 618
         }

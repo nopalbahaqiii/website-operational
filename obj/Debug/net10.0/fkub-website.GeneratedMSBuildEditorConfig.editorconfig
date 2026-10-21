@@ -17,124 +17,127 @@ build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.TargetFrameworkIdentifier = .NETCoreApp
 build_property.TargetFrameworkVersion = v10.0
-build_property.EntryPointFilePath = 
 build_property.RootNamespace = fkub_website
 build_property.RootNamespace = fkub_website
-build_property.ProjectDir = F:\webweb\fkub-website\
+build_property.ProjectDir = /home/naufalbaihaqi/Documents/website/backup-fk/
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
-build_property.RazorLangVersion = 10.0
+build_property.RazorLangVersion = 9.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = F:\webweb\fkub-website
+build_property.MSBuildProjectDirectory = /home/naufalbaihaqi/Documents/website/backup-fk
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 10.0
 build_property.EnableCodeStyleSeverity = 
 
-[F:/webweb/fkub-website/Areas/Admin/Views/Dashboard/Index.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcRGFzaGJvYXJkXEluZGV4LmNzaHRtbA==
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Admin/Views/Dashboard/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvRGFzaGJvYXJkL0luZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Admin/Views/Member/MemberList.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcTWVtYmVyXE1lbWJlckxpc3QuY3NodG1s
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Admin/Views/Member/MemberCreate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvTWVtYmVyL01lbWJlckNyZWF0ZS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Admin/Views/Shared/Partials/_Customizer.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2hhcmVkXFBhcnRpYWxzXF9DdXN0b21pemVyLmNzaHRtbA==
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Admin/Views/Member/MemberList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvTWVtYmVyL01lbWJlckxpc3QuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Admin/Views/Shared/Partials/_Footer.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2hhcmVkXFBhcnRpYWxzXF9Gb290ZXIuY3NodG1s
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Admin/Views/Shared/Partials/_Customizer.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvU2hhcmVkL1BhcnRpYWxzL19DdXN0b21pemVyLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Admin/Views/Shared/Partials/_FooterScripts.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2hhcmVkXFBhcnRpYWxzXF9Gb290ZXJTY3JpcHRzLmNzaHRtbA==
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Admin/Views/Shared/Partials/_Footer.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvU2hhcmVkL1BhcnRpYWxzL19Gb290ZXIuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Admin/Views/Shared/Partials/_HeadCSS.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2hhcmVkXFBhcnRpYWxzXF9IZWFkQ1NTLmNzaHRtbA==
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Admin/Views/Shared/Partials/_FooterScripts.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvU2hhcmVkL1BhcnRpYWxzL19Gb290ZXJTY3JpcHRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Admin/Views/Shared/Partials/_HorizontalNav.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2hhcmVkXFBhcnRpYWxzXF9Ib3Jpem9udGFsTmF2LmNzaHRtbA==
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Admin/Views/Shared/Partials/_HeadCSS.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvU2hhcmVkL1BhcnRpYWxzL19IZWFkQ1NTLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Admin/Views/Shared/Partials/_PageTitle.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2hhcmVkXFBhcnRpYWxzXF9QYWdlVGl0bGUuY3NodG1s
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Admin/Views/Shared/Partials/_HorizontalNav.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvU2hhcmVkL1BhcnRpYWxzL19Ib3Jpem9udGFsTmF2LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Admin/Views/Shared/Partials/_Sidenav.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2hhcmVkXFBhcnRpYWxzXF9TaWRlbmF2LmNzaHRtbA==
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Admin/Views/Shared/Partials/_PageTitle.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvU2hhcmVkL1BhcnRpYWxzL19QYWdlVGl0bGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Admin/Views/Shared/Partials/_TitleMeta.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2hhcmVkXFBhcnRpYWxzXF9UaXRsZU1ldGEuY3NodG1s
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Admin/Views/Shared/Partials/_Sidenav.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvU2hhcmVkL1BhcnRpYWxzL19TaWRlbmF2LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Admin/Views/Shared/Partials/_Topbar.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2hhcmVkXFBhcnRpYWxzXF9Ub3BiYXIuY3NodG1s
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Admin/Views/Shared/Partials/_TitleMeta.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvU2hhcmVkL1BhcnRpYWxzL19UaXRsZU1ldGEuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Admin/Views/Shared/_AdminLayout.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2hhcmVkXF9BZG1pbkxheW91dC5jc2h0bWw=
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Admin/Views/Shared/Partials/_Topbar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvU2hhcmVkL1BhcnRpYWxzL19Ub3BiYXIuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Admin/Views/_ViewImports.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Admin/Views/Shared/_AdminLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvU2hhcmVkL19BZG1pbkxheW91dC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Admin/Views/_ViewStart.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Admin/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Portal/Views/Home/About.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcUG9ydGFsXFZpZXdzXEhvbWVcQWJvdXQuY3NodG1s
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Admin/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Portal/Views/Home/Artikel.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcUG9ydGFsXFZpZXdzXEhvbWVcQXJ0aWtlbC5jc2h0bWw=
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Portal/Views/Home/About.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvUG9ydGFsL1ZpZXdzL0hvbWUvQWJvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Portal/Views/Home/Ibadah.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcUG9ydGFsXFZpZXdzXEhvbWVcSWJhZGFoLmNzaHRtbA==
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Portal/Views/Home/Artikel.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvUG9ydGFsL1ZpZXdzL0hvbWUvQXJ0aWtlbC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Portal/Views/Home/Index.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcUG9ydGFsXFZpZXdzXEhvbWVcSW5kZXguY3NodG1s
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Portal/Views/Home/Ibadah.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvUG9ydGFsL1ZpZXdzL0hvbWUvSWJhZGFoLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Portal/Views/Shared/Error.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcUG9ydGFsXFZpZXdzXFNoYXJlZFxFcnJvci5jc2h0bWw=
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Portal/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvUG9ydGFsL1ZpZXdzL0hvbWUvSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Portal/Views/Shared/Partial/_Footer.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcUG9ydGFsXFZpZXdzXFNoYXJlZFxQYXJ0aWFsXF9Gb290ZXIuY3NodG1s
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Portal/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvUG9ydGFsL1ZpZXdzL1NoYXJlZC9FcnJvci5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Portal/Views/Shared/Partial/_HeadCSS.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcUG9ydGFsXFZpZXdzXFNoYXJlZFxQYXJ0aWFsXF9IZWFkQ1NTLmNzaHRtbA==
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Portal/Views/Shared/Partial/_Footer.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvUG9ydGFsL1ZpZXdzL1NoYXJlZC9QYXJ0aWFsL19Gb290ZXIuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Portal/Views/Shared/Partial/_Navbar.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcUG9ydGFsXFZpZXdzXFNoYXJlZFxQYXJ0aWFsXF9OYXZiYXIuY3NodG1s
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Portal/Views/Shared/Partial/_HeadCSS.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvUG9ydGFsL1ZpZXdzL1NoYXJlZC9QYXJ0aWFsL19IZWFkQ1NTLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Portal/Views/Shared/Partial/_TitleMeta.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcUG9ydGFsXFZpZXdzXFNoYXJlZFxQYXJ0aWFsXF9UaXRsZU1ldGEuY3NodG1s
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Portal/Views/Shared/Partial/_Navbar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvUG9ydGFsL1ZpZXdzL1NoYXJlZC9QYXJ0aWFsL19OYXZiYXIuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Portal/Views/Shared/Partial/_Vendor.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcUG9ydGFsXFZpZXdzXFNoYXJlZFxQYXJ0aWFsXF9WZW5kb3IuY3NodG1s
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Portal/Views/Shared/Partial/_TitleMeta.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvUG9ydGFsL1ZpZXdzL1NoYXJlZC9QYXJ0aWFsL19UaXRsZU1ldGEuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Portal/_ViewImports.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcUG9ydGFsXF9WaWV3SW1wb3J0cy5jc2h0bWw=
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Portal/Views/Shared/Partial/_Vendor.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvUG9ydGFsL1ZpZXdzL1NoYXJlZC9QYXJ0aWFsL19WZW5kb3IuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Portal/_ViewStart.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcUG9ydGFsXF9WaWV3U3RhcnQuY3NodG1s
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Portal/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvUG9ydGFsL19WaWV3SW1wb3J0cy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[F:/webweb/fkub-website/Areas/Portal/Views/Shared/_Layout.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcUG9ydGFsXFZpZXdzXFNoYXJlZFxfTGF5b3V0LmNzaHRtbA==
-build_metadata.AdditionalFiles.CssScope = b-x4lt2hmvd8
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Portal/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvUG9ydGFsL19WaWV3U3RhcnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/naufalbaihaqi/Documents/website/backup-fk/Areas/Portal/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvUG9ydGFsL1ZpZXdzL1NoYXJlZC9fTGF5b3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = b-xmep5vut0d

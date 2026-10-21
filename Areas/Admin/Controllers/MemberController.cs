@@ -16,5 +16,11 @@ public class MemberController : Controller
     {
         return View();
     }
+
+    [HttpGet("create")]
+    public async Task<IActionResult> MemberCreate()
+    {
+        return View();
+    }
 }
 
