@@ -1,7 +1,14 @@
 ﻿@{
     ViewData["Title"] = "List";
 }
+@using fkub_website.Models
+@model List<Member>
 
 <div>
     <h1>This Member List Page</h1>
+
+    @foreach (var member in Model)
+    {
+        <p> My First Name is @member.FirstName</p>
+    }
 </div>

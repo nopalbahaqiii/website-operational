@@ -2,7 +2,7 @@
 <div class="sidenav-menu">
 
     <!-- Brand Logo -->
-    @* <a href=@Url.Action("Index", "/admin/dashboard") class="logo"> *@
+
     <a asp-area="Admin" asp-controller="Dashboard" asp-action="Index">
         <span class="logo-light">
             <span class="logo-lg"><img src="~/admin/images/logo.png" alt="logo"></span>
@@ -36,7 +36,7 @@
         <div class="sidenav-user">
             <div class="dropdown-center text-center">
                 <a class="topbar-link dropdown-toggle text-reset drop-arrow-none px-2" data-bs-toggle="dropdown"
-                    type="button" aria-haspopup="false" aria-expanded="false">
+                   type="button" aria-haspopup="false" aria-expanded="false">
                     <img src="~/admin/images/users/avatar-1.jpg" width="46" class="rounded-circle" alt="user-image">
                     <span class="d-flex gap-1 sidenav-user-name my-2">
                         <span>
@@ -95,13 +95,13 @@
         </div>
 
         <!--- Sidenav Menu -->
-        
+
         <ul class="side-nav">
             <li class="side-nav-title mt-2">
                 Menu
             </li>
             <li class="side-nav-item">
-                <a href=@Url.Action(action : "dashboard", controller : "admin") class="side-nav-link">
+                <a href=@Url.Action(action: "dashboard", controller: "admin") class="side-nav-link">
                     <span class="menu-icon"><i class="ti ti-dashboard"></i></span>
                     <span class="menu-text"> Dashboard </span>
                     <span class="badge bg-danger rounded-pill">9+</span>
@@ -191,7 +191,7 @@
 
             <li class="side-nav-item">
                 <a data-bs-toggle="collapse" href="#sidebarInvoice" aria-expanded="false" aria-controls="sidebarInvoice"
-                    class="side-nav-link">
+                   class="side-nav-link">
                     <span class="menu-icon"><i class="ti ti-invoice"></i></span>
                     <span class="menu-text"> Artikel</span>
                     <span class="menu-arrow"></span>
@@ -223,7 +223,7 @@
 
             <li class="side-nav-item">
                 <a data-bs-toggle="collapse" href="#sidebarContacts" aria-expanded="false"
-                    aria-controls="sidebarContacts" class="side-nav-link">
+                   aria-controls="sidebarContacts" class="side-nav-link">
                     <span class="menu-icon"><i class="ti ti-user-square-rounded"></i></span>
                     <span class="menu-text"> Member</span>
                     <span class="menu-arrow"></span>
@@ -233,6 +233,11 @@
                         <li class="side-nav-item">
                             <a asp-area="Admin" asp-controller="Member" asp-action="MemberList" class="side-nav-link">
                                 <span class="menu-text">List</span>
+                            </a>
+                        </li>
+                        <li class="side-nav-item">
+                            <a asp-area="Admin" asp-controller="Member" asp-action="MemberCreate" class="side-nav-link">
+                                <span class="menu-text">Create</span>
                             </a>
                         </li>
                         @* <li class="side-nav-item">
@@ -398,7 +403,7 @@
                 </a>
             </li> *@
 
-@*  /////////////////// COMPONENTS ////////////////// *@
+            @* /////////////////// COMPONENTS ////////////////// *@
             @* <li class="side-nav-title mt-2">Components</li>
 
             <li class="side-nav-item">
@@ -837,7 +842,7 @@
                 </div>
             </li> *@
 
-@* ///////////////// MORE SIDE ///////////////////// *@
+            @* ///////////////// MORE SIDE ///////////////////// *@
 
             @* <li class="side-nav-title mt-2">
                 More
@@ -951,7 +956,7 @@
         @* <div class="help-box text-center">
              <h5 class="fw-semibold fs-16">Unlimited Access</h5>
             <p class="mb-3 text-muted">Upgrade to plan to get access to unlimited reports</p>
-            <a href="javascript: void(0);" class="btn btn-danger btn-sm">Upgrade</a> 
+            <a href="javascript: void(0);" class="btn btn-danger btn-sm">Upgrade</a>
         </div> *@
 
         <div class="clearfix"></div>
