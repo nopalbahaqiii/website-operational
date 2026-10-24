@@ -1,0 +1,4 @@
+{
+  "plugins": ["prettier-plugin-razor2"],
+  "csharpierEnabled": false
+}

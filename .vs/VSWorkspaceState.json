@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Areas",
+    "\\Areas\\Admin",
+    "\\Areas\\Admin\\Views",
+    "\\Areas\\Admin\\Views\\Member",
+    "\\wwwroot",
+    "\\wwwroot\\admin",
+    "\\wwwroot\\admin\\js",
+    "\\wwwroot\\admin\\js\\memberComponents"
+  ],
+  "SelectedNode": "\\Areas\\Admin\\Views\\Member\\MemberList.cshtml",
+  "PreviewInSolutionExplorer": false
+}

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("fkub-website")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+eeda0502c76ac3f42427ac88685a4d31e8ef7192")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+122881435f508b7b49e77ebdf252b6ef94e50146")]
 [assembly: System.Reflection.AssemblyProductAttribute("fkub-website")]
 [assembly: System.Reflection.AssemblyTitleAttribute("fkub-website")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

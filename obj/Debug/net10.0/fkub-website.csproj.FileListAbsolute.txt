@@ -3805,3 +3805,7 @@ F:\webweb\fkub-website\obj\Debug\net10.0\swae.build.ex.cache
 F:\webweb\fkub-website\obj\Debug\net10.0\fkub-web.A1DEC510.Up2Date
 F:\webweb\fkub-website\obj\Debug\net10.0\fkub-website.genruntimeconfig.cache
 F:\webweb\fkub-website\obj\Debug\net10.0\ref\fkub-website.dll
+F:\webweb\fkub-website\bin\Debug\net10.0\.prettierrc.json
+F:\webweb\fkub-website\bin\Debug\net10.0\package-lock.json
+F:\webweb\fkub-website\bin\Debug\net10.0\package.json
+F:\webweb\fkub-website\obj\Debug\net10.0\compressed\tvr7kykmjh-{0}-8fignueh8d-8fignueh8d.gz
