@@ -1,4 +1,5 @@
 using fkub_website.Data;
+using fkub_website.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
@@ -9,17 +10,13 @@ namespace fkub_website.Areas.Admin.Controllers;
 public class MemberController(DbStoreContext context) : Controller
 {
 
-    public IActionResult Member()
-    {
-        return View();
-    }
+
+    /////////////////////// VIEWS /////////////////////////////
 
     [HttpGet("list")]
-    public async Task<IActionResult> MemberList()
+    public IActionResult MemberList()
     {
-        var member = await context.Members.ToListAsync();
-
-        return View(member);
+        return View();
     }
 
     [HttpGet("create")]
@@ -27,5 +24,59 @@ public class MemberController(DbStoreContext context) : Controller
     {
         return View();
     }
+
+
+    //////////////////// API ///////////////////////////////
+    [HttpGet("api/list")]
+    public async Task<IActionResult> GetMemberList()
+    {
+        var member = await context.Members.ToListAsync();
+
+        return Ok(member);
+    }
+
+
+
+    // [HttpPost]
+    // [ActionName("create")]
+    // public async Task<IActionResult> CreateMember(Member member)
+    // {
+    //     context.Members.Add(member);
+
+    //     var result = await context.SaveChangesAsync() > 0;
+    //     return RedirectToAction("list", result);
+    // }
+
+    // [HttpPost]
+    // public IActionResult Update(int? id)
+    // {
+    //     if (id == null || id == 0) return NotFound();
+
+    //     var member = context.Members.Find(id);
+
+    //     member
+    //     return View();
+    // }
+
+    // FOR RAZOR VIEW
+    // [HttpPost]
+    // [ValidateAntiForgeryToken]
+    // [ActionName("CreateView")]
+    // public IActionResult CreatePost(Member member)
+    // {
+    //     // Error Message if same name
+    //     if (!String.IsNullOrEmpty(member.FirstName) && context.Members.Any(m => m.FirstName == member.FirstName))
+    //     {
+    //         ModelState.AddModelError("", "Member Name Already Exist!");
+    //     }
+
+    //     if (ModelState.IsValid)
+    //     {
+    //         context.Members.Add(member);
+    //         context.SaveChanges();
+    //         return RedirectToAction("Member");
+    //     }
+    //     return View();
+    // }
 }
 

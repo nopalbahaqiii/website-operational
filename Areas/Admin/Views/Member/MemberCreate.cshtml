@@ -2,6 +2,170 @@
     ViewBag.Title = "Create";
 }
 
-<div>
-    <h1>This is Member Create</h1>
+<div class="card">
+  <div
+    class="card-header border-bottom border-dashed d-flex align-items-center"
+  >
+    <h1>Create Member</h1>
+  </div>
+
+  <div class="card-body">
+    <form id="member-form">
+      <div class="row">
+        <!-- kolom kiri -->
+        <div class="col-lg-6">
+          <div class="mb-3">
+            <label for="first-name" class="form-label">First Name</label>
+            <input
+              type="text"
+              id="first-name"
+              name="FirstName"
+              class="form-control"
+              placeholder="First Name"
+              required
+            />
+          </div>
+          <div class="mb-3">
+            <label for="last-name" class="form-label">Last Name</label>
+            <input
+              type="text"
+              id="last-name"
+              name="LastName"
+              class="form-control"
+              placeholder="Last Name"
+              required
+            />
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="Email"
+              class="form-control"
+              placeholder="Email"
+            />
+          </div>
+          <div class="mb-3">
+            <label for="departement" class="form-label">Departement</label>
+            <input
+              type="text"
+              id="departement"
+              name="Departement"
+              class="form-control"
+              placeholder="Departement"
+              required
+            />
+          </div>
+        </div>
+
+        <!-- kolom kanan -->
+        <div class="col-lg-6">
+          <div class="mb-3">
+            <label for="hire-date" class="form-label">Hire Date</label>
+            <input
+              type="date"
+              id="hire-date"
+              name="HireDate"
+              class="form-control"
+            />
+          </div>
+          <div class="mb-3">
+            <label for="salary" class="form-label">Salary</label>
+            <input
+              type="number"
+              id="salary"
+              name="Salary"
+              class="form-control"
+              placeholder="Salary"
+              min="0"
+              step="0.01"
+              required
+            />
+          </div>
+          <div class="mb-3">
+            <label for="status" class="form-label">Status</label>
+            <select id="form-select" name="select" class="form-select" required>
+              <option value="Active">Active</option>
+              <option value="Active">Inactive</option>
+              <option value="Active">Resign</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </form>
+
+    <!--- UPLOAD --->
+    <hr />
+    <h5 class="header-title mb-2">File Upload</h5>
+
+    <form
+      action="/"
+      method="post"
+      class="dropzone"
+      id="myAwesomeDropzone"
+      data-plugin="dropzone"
+      data-previews-container="#file-previews"
+      data-upload-preview-template="#uploadPreviewTemplate"
+    >
+      <div class="fallback">
+        <input name="file" type="file" multiple />
+      </div>
+
+      <div class="dz-message needsclick">
+        <i class="ti ti-cloud-upload h1 text-muted"></i>
+        <h3>Drop files here or click to upload.</h3>
+      </div>
+    </form>
+
+    <div class="dropzone-previews mt-3" id="file-previews"></div>
+
+    @* template preview file (disembunyikan, dipakai dropzone) *@
+    <div class="d-none" id="uploadPreviewTemplate">
+      <div class="card mt-1 mb-0 shadow-none border">
+        <div class="p-2">
+          <div class="row align-items-center">
+            <div class="col-auto">
+              <img
+                data-dz-thumbnail
+                src="#"
+                class="avatar-sm rounded bg-light"
+                alt=""
+              />
+            </div>
+            <div class="col ps-0">
+              <a
+                href="javascript:void(0);"
+                class="text-muted fw-medium"
+                data-dz-name
+              ></a>
+              <p class="mb-0" data-dz-size></p>
+            </div>
+            <div class="col-auto">
+              <a href="" class="btn btn-link btn-lg text-muted" data-dz-remove>
+                <i class="ti ti-x"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--- VALIDATION BUTTON --->
+    <div class="d-flex justify-content-end gap-2 mb-2">
+      <a
+        asp-area="Admin"
+        asp-controller="Member"
+        asp-action="MemberList"
+        class="btn btn-light"
+        >Cancel
+      </a>
+      <button type="submit" class="btn btn-success">Submit</button>
+    </div>
+  </div>
 </div>
+
+@section scripts
+{
+  <script src="~/admin/js/components/form-fileupload.js"></script>
+}
