@@ -1,0 +1,14 @@
+# --- .NET Core / Visual Studio Build Artifacts ---
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.userosscache
+.DS_Store
+
+# --- Database & Local Settings (Supaya Connection String aman) ---
+appsettings.Development.json
+*.db
+*.db-shm
+*.db-wal
