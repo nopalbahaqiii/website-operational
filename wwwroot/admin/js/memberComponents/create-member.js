@@ -10,13 +10,16 @@ form.addEventListener("submit", async (e) => {
       method: "POST",
       body: new FormData(form),
     });
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+    if (!response.ok) {
+      const detail = await response.text();
+      throw new Error(`HTTP ${response.status}: ${detail}`);
+    }
 
     window.location.href = "/admin/member/list";
   } catch (err) {
     console.error(err);
-    alert("Gagal menyimpan member.");
-  } finally {
+    alert("Gagal menyimpan member. Cek console untuk detail.");
     submitBtn.disabled = false;
   }
 });

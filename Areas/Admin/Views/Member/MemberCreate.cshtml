@@ -84,8 +84,8 @@
             />
           </div>
           <div class="mb-3">
-            <label for="status" class="form-label">Status</label>
-            <select id="form-select" name="select" class="form-select" required>
+            <label for="form-select" class="form-label">Status</label>
+            <select id="form-select" name="Status" class="form-select" required>
               <option value="Active">Active</option>
               <option value="Active">Inactive</option>
               <option value="Active">Resign</option>
@@ -96,6 +96,7 @@
     </form>
 
     <!--- UPLOAD --->
+    <!---
     <hr />
     <h5 class="header-title mb-2">File Upload</h5>
 
@@ -150,6 +151,7 @@
         </div>
       </div>
     </div>
+    --->
 
     <!--- VALIDATION BUTTON --->
     <div class="d-flex justify-content-end gap-2 mb-2">
@@ -160,7 +162,14 @@
         class="btn btn-light"
         >Cancel
       </a>
-      <button type="submit" class="btn btn-success">Submit</button>
+      <button
+        id="submit-member"
+        type="submit"
+        class="btn btn-success"
+        form="member-form"
+      >
+        Submit
+      </button>
     </div>
   </div>
 </div>
@@ -168,4 +177,5 @@
 @section scripts
 {
   <script src="~/admin/js/components/form-fileupload.js"></script>
+  <script src="~/admin/js/memberComponents/create-member.js"></script>
 }

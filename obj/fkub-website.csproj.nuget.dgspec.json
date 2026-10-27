@@ -1,36 +1,30 @@
 {
   "format": 1,
   "restore": {
-    "F:\\webweb\\fkub-website\\fkub-website.csproj": {}
+    "/home/naufalbaihaqi/Documents/website/backup-fk/fkub-website.csproj": {}
   },
   "projects": {
-    "F:\\webweb\\fkub-website\\fkub-website.csproj": {
+    "/home/naufalbaihaqi/Documents/website/backup-fk/fkub-website.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\webweb\\fkub-website\\fkub-website.csproj",
+        "projectUniqueName": "/home/naufalbaihaqi/Documents/website/backup-fk/fkub-website.csproj",
         "projectName": "fkub-website",
-        "projectPath": "F:\\webweb\\fkub-website\\fkub-website.csproj",
-        "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "F:\\webweb\\fkub-website\\obj\\",
+        "projectPath": "/home/naufalbaihaqi/Documents/website/backup-fk/fkub-website.csproj",
+        "packagesPath": "/home/naufalbaihaqi/.nuget/packages/",
+        "outputPath": "/home/naufalbaihaqi/Documents/website/backup-fk/obj/",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "/home/naufalbaihaqi/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "/usr/lib/dotnet/library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net10.0": {
-            "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {}
           }
@@ -45,11 +39,10 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.400"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net10.0": {
-          "framework": "net10.0",
           "targetAlias": "net10.0",
           "dependencies": {
             "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
@@ -84,7 +77,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.402/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/10.0.112/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
