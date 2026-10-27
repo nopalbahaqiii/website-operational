@@ -220,17 +220,24 @@
         <div class="collapse" id="sidebarInvoice">
           <ul class="sub-menu">
             <li class="side-nav-item">
-              <a href="@Url.Action("Invoices", "Apps")" class="side-nav-link">
-                <span class="menu-text">Data Artikel</span>
+              <a
+                asp-area="Admin"
+                asp-controller="Artikel"
+                asp-action="ArtikelList"
+                class="side-nav-link"
+              >
+                <span class="menu-text">List Artikel</span>
               </a>
             </li>
+
             <li class="side-nav-item">
-              <a href="@Url.Action("InvoiceDetails", "Apps")" class="side-nav-link">
-                <span class="menu-text">Detail Artikel</span>
-              </a>
-            </li>
-            <li class="side-nav-item">
-              <a href="@Url.Action("InvoiceCreate", "Apps")" class="side-nav-link">
+              <a
+                asp-area="Admin"
+                asp-controller="Artikel"
+                asp-action="ArtikelCreate"
+                a
+                class="side-nav-link"
+              >
                 <span class="menu-text">Buat Artikel</span>
               </a>
             </li>

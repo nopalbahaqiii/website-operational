@@ -3810,3 +3810,5 @@ F:\webweb\fkub-website\bin\Debug\net10.0\package-lock.json
 F:\webweb\fkub-website\bin\Debug\net10.0\package.json
 F:\webweb\fkub-website\obj\Debug\net10.0\compressed\tvr7kykmjh-{0}-y47u75k6ea-y47u75k6ea.gz
 F:\webweb\fkub-website\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+F:\webweb\fkub-website\obj\Debug\net10.0\compressed\gjxk55gufh-{0}-dxrw9kyf49-dxrw9kyf49.gz
+F:\webweb\fkub-website\obj\Debug\net10.0\compressed\t9gjr85vfu-{0}-t2caobdhvu-t2caobdhvu.gz

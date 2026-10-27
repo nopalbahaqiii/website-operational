@@ -76,7 +76,6 @@ namespace fkub_website.Data.Migrations
                         .HasColumnName("title");
 
                     b.Property<string>("UsersId")
-                        .IsRequired()
                         .HasColumnType("nvarchar(450)")
                         .HasColumnName("users_id");
 
@@ -87,6 +86,73 @@ namespace fkub_website.Data.Migrations
                     b.HasIndex("UsersId");
 
                     b.ToTable("Artikel");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Category = 0,
+                            Date = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Dialog tokoh lintas agama tingkat kelurahan.",
+                            IsEdited = false,
+                            Isi_article = "FKUB Jakarta Barat menggelar dialog lintas agama yang dihadiri tokoh dari enam agama untuk membahas kerukunan di tingkat kelurahan.",
+                            MemberId = 1,
+                            PictureUrl = "-",
+                            Slug = "dialog-lintas-agama-jakarta-barat",
+                            Title = "Dialog Lintas Agama Jakarta Barat"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Category = 0,
+                            Date = new DateTime(2025, 2, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Pembagian sembako oleh relawan lintas agama.",
+                            IsEdited = false,
+                            Isi_article = "Ratusan relawan dari berbagai rumah ibadah membagikan paket sembako kepada warga yang membutuhkan di wilayah Jakarta Barat.",
+                            MemberId = 1,
+                            PictureUrl = "-",
+                            Slug = "bakti-sosial-bersama-umat-lintas-agama",
+                            Title = "Bakti Sosial Bersama Umat Lintas Agama"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Category = 0,
+                            Date = new DateTime(2025, 3, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Rapat tahunan program kerja dan evaluasi.",
+                            IsEdited = true,
+                            Isi_article = "Rapat koordinasi tahunan membahas program kerja, evaluasi kegiatan, dan penguatan peran FKUB dalam menjaga kerukunan di ibu kota.",
+                            MemberId = 1,
+                            PictureUrl = "-",
+                            Slug = "rapat-koordinasi-fkub-dki-jakarta",
+                            Title = "Rapat Koordinasi FKUB DKI Jakarta"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Category = 0,
+                            Date = new DateTime(2025, 4, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Doa bersama dan pentas budaya lintas agama.",
+                            IsEdited = false,
+                            Isi_article = "Peringatan Hari Toleransi diisi dengan doa bersama, pentas seni budaya, dan penandatanganan komitmen menjaga kerukunan antarumat beragama.",
+                            MemberId = 1,
+                            PictureUrl = "-",
+                            Slug = "peringatan-hari-toleransi-internasional",
+                            Title = "Peringatan Hari Toleransi Internasional"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            Category = 0,
+                            Date = new DateTime(2025, 5, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Pelatihan moderasi beragama bagi pemuda.",
+                            IsEdited = false,
+                            Isi_article = "Pelatihan selama dua hari ini membekali pemuda dengan pemahaman moderasi beragama, komunikasi lintas iman, dan cara menangkal hoaks bernuansa SARA.",
+                            MemberId = 1,
+                            PictureUrl = "-",
+                            Slug = "pelatihan-moderasi-beragama-untuk-pemuda",
+                            Title = "Pelatihan Moderasi Beragama untuk Pemuda"
+                        });
                 });
 
             modelBuilder.Entity("fkub_website.Models.Member", b =>
@@ -201,9 +267,7 @@ namespace fkub_website.Data.Migrations
 
                     b.HasOne("fkub_website.Models.Users", "User")
                         .WithMany()
-                        .HasForeignKey("UsersId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
+                        .HasForeignKey("UsersId");
 
                     b.Navigation("Member");
 

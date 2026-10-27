@@ -47,9 +47,9 @@ public class Artikels
 
   public Member? Member { get; set; }
 
-  [Required]
+
   [Column("users_id")]  // atau nama lain yang kamu pilih
-  public required string UsersId { get; set; }
+  public string? UsersId { get; set; }
 
   public Users? User { get; set; }
 

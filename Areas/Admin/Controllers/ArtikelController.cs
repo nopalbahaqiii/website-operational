@@ -1,12 +1,14 @@
+using fkub_website.Data;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 
 namespace fkub_website.Areas.Admin.Controllers
 {
 
     [Area("Admin")]
     [Route("/admin/artikel")]
-    public class ArtikelController : Controller
+    public class ArtikelController(DbStoreContext context) : Controller
     {
         /////////////////////// VIEWS /////////////////////////////
 
@@ -30,7 +32,16 @@ namespace fkub_website.Areas.Admin.Controllers
 
 
 
+
         /////////////////////// DATA //////////////////////////////
+
+        [HttpGet("api/list")]
+        public async Task<IActionResult> GetArtikelData()
+        {
+            var artikel = await context.Artikels.ToListAsync();
+
+            return Ok(artikel);
+        }
 
     }
 }

@@ -1,11 +1,85 @@
 ﻿@{
-    ViewBag.Title = "Arikel List";
+  ViewBag.Title = "Artikel List";
 }
 
-<div class="card">
-  <div
-    class="card-header border-bottom border-dashed d-flex align-items-center"
-  >
-    <h1>This Artikel Page</h1>
+<div class="row">
+  <div class="col-12">
+    <div class="card">
+      <div
+        class="card-header border-bottom justify-content-between d-flex flex-wrap align-items-center gap-2"
+      >
+        <div class="flex-shrink-0 d-flex align-items-center gap-2">
+          <div class="position-relative">
+            <input
+              type="text"
+              id="artikelsearch-input"
+              class="form-control bg-light bg-opacity-50 border-0 ps-4"
+              placeholder="Search Here..."
+            />
+            <i
+              class="ti ti-search position-absolute top-50 translate-middle-y start-0 ms-2"
+            ></i>
+          </div>
+        </div>
+
+        @* ganti ke asp-* kalau action ArtikelCreate sudah ada *@
+        <a href="/admin/artikel/create" class="btn btn-primary">
+          <i class="ti ti-plus me-1"></i>Add Artikel
+        </a>
+      </div>
+
+      <div class="table-responsive">
+        <table class="table table-striped-columns text-nowrap mb-0">
+          <thead class="bg-light-subtle">
+            <tr>
+              <th class="ps-3 fs-12 text-uppercase text-muted py-1">No.</th>
+              <th class="ps-3 fs-12 text-uppercase text-muted py-1">Judul</th>
+              <th class="fs-12 text-uppercase text-muted py-1">Konten</th>
+              <th class="fs-12 text-uppercase text-muted py-1">Kategori</th>
+              <th class="fs-12 text-uppercase text-muted py-1">
+                Tanggal Terbit
+              </th>
+              <th class="fs-12 text-uppercase text-muted py-1">Gambar</th>
+              <th class="fs-12 text-uppercase text-muted py-1">Deskripsi</th>
+              <th class="fs-12 text-uppercase text-muted py-1">Publish User</th>
+              <th class="fs-12 text-uppercase text-muted py-1">Edited</th>
+              <th
+                class="text-center py-1 fs-12 text-uppercase text-muted"
+                style="width: 120px"
+              >
+                Action
+              </th>
+            </tr>
+          </thead>
+          <tbody id="table-artikel"></tbody>
+        </table>
+      </div>
+
+      @* ===== PAGINATION (statis dulu) ===== *@
+      <div class="card-footer">
+        <div class="d-flex justify-content-end">
+          <ul class="pagination mb-0 justify-content-center">
+            <li class="page-item disabled">
+              <a href="#" class="page-link"
+                ><i class="ti ti-chevrons-left"></i
+              ></a>
+            </li>
+            <li class="page-item active">
+              <a href="#" class="page-link">1</a>
+            </li>
+            <li class="page-item">
+              <a href="#" class="page-link"
+                ><i class="ti ti-chevrons-right"></i
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
   </div>
 </div>
+
+@section scripts
+{
+  <script src="~/admin/js/artikelComponents/artikelJs.js"></script>
+}

@@ -35,6 +35,20 @@ public class MemberController(DbStoreContext context) : Controller
         return Ok(member);
     }
 
+    [HttpPost("api/create")]
+    public async Task<IActionResult> CreateMember(Member member)
+    {
+        if (!ModelState.IsValid) return BadRequest(ModelState);
+
+        member.Id = 0; // cegah client mengirim Id sendiri
+
+        context.Members.Add(member);
+        var result = await context.SaveChangesAsync() > 0;
+
+        if (result) return Ok();
+
+        return BadRequest();
+    }
 
 
     // [HttpPost]
