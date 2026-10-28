@@ -4,6 +4,10 @@ const modalEl = document.getElementById("danger-header-modal");
 const deleteNameEl = document.getElementById("delete-member-name");
 const createMember = document.getElementById("create-member-link");
 
+// ------------ Delete Member ---------------
+const confirmDeleteBtn = document.getElementById("confirm-delete");
+let deleteId = null;
+
 const COLUMN_COUNT = 8;
 
 // ---------- helper ----------
@@ -48,6 +52,7 @@ const loadMember = async () => {
       .map(
         (m) => `
         <tr>
+          <td>${m.id}.</td>
           <td>${escapeHtml(m.firstName)}</td>
           <td>${escapeHtml(m.lastName)}</td>
           <td>${escapeHtml(m.email)}</td>
@@ -78,7 +83,28 @@ const loadMember = async () => {
 
 // ---------- modal hapus: isi nama member dari tombol yang diklik ----------
 modalEl.addEventListener("show.bs.modal", (e) => {
-  deleteNameEl.textContent = e.relatedTarget.dataset.memberName;
+  const { memberId, memberName } = e.relatedTarget.dataset;
+  deleteId = memberId;
+  deleteNameEl.textContent = memberName;
+});
+
+confirmDeleteBtn.addEventListener("click", async () => {
+  confirmDeleteBtn.disabled = true;
+
+  try {
+    const response = await fetch(`/admin/member/api/delete/${deleteId}`, {
+      method: "DELETE",
+    });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+    bootstrap.Modal.getInstance(modalEl).hide();
+    await loadMember();
+  } catch (err) {
+    console.error(err);
+    alert("Gagal menghapus member.");
+  } finally {
+    confirmDeleteBtn.disabled = false;
+  }
 });
 
 // createMember.addEventListener(() => {});

@@ -2548,5 +2548,6 @@ F:/webweb/fkub-website/obj/Debug/net10.0/compressed/t9gjr85vfu-{0}-t2caobdhvu-t2
 /home/naufalbaihaqi/Documents/website/backup-fk/bin/Debug/net10.0/package.json
 /home/naufalbaihaqi/Documents/website/backup-fk/bin/Debug/net10.0/Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
 /home/naufalbaihaqi/Documents/website/backup-fk/obj/Debug/net10.0/compressed/gjxk55gufh-{0}-5d0z3ijrxv-5d0z3ijrxv.gz
-/home/naufalbaihaqi/Documents/website/backup-fk/obj/Debug/net10.0/compressed/tvr7kykmjh-{0}-t0x4giofr8-t0x4giofr8.gz
 /home/naufalbaihaqi/Documents/website/backup-fk/obj/Debug/net10.0/compressed/t9gjr85vfu-{0}-poqavxnk43-poqavxnk43.gz
+/home/naufalbaihaqi/Documents/website/backup-fk/bin/Debug/net10.0/Bogus.dll
+/home/naufalbaihaqi/Documents/website/backup-fk/obj/Debug/net10.0/compressed/tvr7kykmjh-{0}-hfo32c3ydb-hfo32c3ydb.gz

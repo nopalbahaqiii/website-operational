@@ -50,6 +50,20 @@ public class MemberController(DbStoreContext context) : Controller
         return BadRequest();
     }
 
+    [HttpDelete("api/delete/{id:int}")]
+    public async Task<IActionResult> DeleteMember(int id)
+    {
+        var member = await context.Members.FindAsync(id);
+        if (member == null) return NotFound();
+
+        context.Members.Remove(member);
+
+        var result = await context.SaveChangesAsync() > 0;
+        if (result) return Ok();
+
+        return BadRequest("Data tidak ada");
+    }
+
 
     // [HttpPost]
     // [ActionName("create")]

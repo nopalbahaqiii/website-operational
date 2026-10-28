@@ -1,11 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "OnwweIefFk0=",
+  "dgSpecHash": "3nOCunXreFs=",
   "success": true,
   "projectFilePath": "/home/naufalbaihaqi/Documents/website/backup-fk/fkub-website.csproj",
   "expectedPackageFiles": [
     "/home/naufalbaihaqi/.nuget/packages/azure.core/1.47.1/azure.core.1.47.1.nupkg.sha512",
     "/home/naufalbaihaqi/.nuget/packages/azure.identity/1.14.2/azure.identity.1.14.2.nupkg.sha512",
+    "/home/naufalbaihaqi/.nuget/packages/bogus/35.6.5/bogus.35.6.5.nupkg.sha512",
     "/home/naufalbaihaqi/.nuget/packages/humanizer.core/2.14.1/humanizer.core.2.14.1.nupkg.sha512",
     "/home/naufalbaihaqi/.nuget/packages/microsoft.aspnetcore.identity.entityframeworkcore/10.0.7/microsoft.aspnetcore.identity.entityframeworkcore.10.0.7.nupkg.sha512",
     "/home/naufalbaihaqi/.nuget/packages/microsoft.bcl.asyncinterfaces/8.0.0/microsoft.bcl.asyncinterfaces.8.0.0.nupkg.sha512",
