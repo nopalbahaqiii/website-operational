@@ -25,6 +25,11 @@ public class MemberController(DbStoreContext context) : Controller
         return View();
     }
 
+    [HttpGet("detail" + "/{id:int}")]
+    public async Task<IActionResult> MemberDetail()
+    {
+        return View();
+    }
 
     //////////////////// API ///////////////////////////////
     [HttpGet("api/list")]
@@ -49,6 +54,17 @@ public class MemberController(DbStoreContext context) : Controller
 
         return BadRequest();
     }
+
+    [HttpGet("api/detail" + "{id:int}")]
+    public async Task<IActionResult> GetMemberDetail(int id)
+    {
+        var memberId = await context.Members.FindAsync(id);
+
+        return Ok(memberId);
+    }
+
+
+
 
     [HttpDelete("api/delete/{id:int}")]
     public async Task<IActionResult> DeleteMember(int id)

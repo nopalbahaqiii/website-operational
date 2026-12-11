@@ -1,26 +1,25 @@
 {
   "format": 1,
   "restore": {
-    "/home/naufalbaihaqi/Documents/website/backup-fk/fkub-website.csproj": {}
+    "F:\\webweb\\fkub-website\\fkub-website.csproj": {}
   },
   "projects": {
-    "/home/naufalbaihaqi/Documents/website/backup-fk/fkub-website.csproj": {
+    "F:\\webweb\\fkub-website\\fkub-website.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/naufalbaihaqi/Documents/website/backup-fk/fkub-website.csproj",
+        "projectUniqueName": "F:\\webweb\\fkub-website\\fkub-website.csproj",
         "projectName": "fkub-website",
-        "projectPath": "/home/naufalbaihaqi/Documents/website/backup-fk/fkub-website.csproj",
-        "packagesPath": "/home/naufalbaihaqi/.nuget/packages/",
-        "outputPath": "/home/naufalbaihaqi/Documents/website/backup-fk/obj/",
+        "projectPath": "F:\\webweb\\fkub-website\\fkub-website.csproj",
+        "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
+        "outputPath": "F:\\webweb\\fkub-website\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/naufalbaihaqi/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
-          "/usr/lib/dotnet/library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -81,7 +80,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/10.0.112/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
